@@ -56,7 +56,7 @@ git clone https://github.com/YourUsername/YourRepository.git
 3. Replace the API key in the JavaScript file:
 
 ```javascript
-const apikey = "YOUR_API_KEY";
+const apikey = "c95d4e47d0d763e6ad3611f59d100ee0";
 ```
 
 ## 📸 Screenshot
