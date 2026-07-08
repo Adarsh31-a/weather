@@ -41,10 +41,6 @@ Weather-App/
 
 1. Clone the repository:
 
-```bash
-git clone https://github.com/YourUsername/YourRepository.git
-```
-
 2. Open the project folder.
 
 3. Open `index.html` in your browser.
